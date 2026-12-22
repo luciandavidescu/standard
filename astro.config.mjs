@@ -12,6 +12,11 @@ export default defineConfig({
 		layout: "constrained",
 		responsiveStyles: true,
 	},
+	i18n: {
+    defaultLocale: "ro",
+    locales: ["ro", "en"],
+    fallback: { en: "ro"},
+  },
 	vite: {
 		css: {
 			// Keep light-dark() native so the footer theme switcher works in
